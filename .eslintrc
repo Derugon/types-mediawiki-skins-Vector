@@ -1,0 +1,10 @@
+{
+	"extends": [
+		"wikimedia/client",
+		"wikimedia/mediawiki"
+	],
+	"rules": {
+		"jsdoc/require-param-type": "off",
+		"jsdoc/require-returns-type": "off"
+	}
+}
